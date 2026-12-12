@@ -1,7 +1,7 @@
 IL2MouseStick v0.2 — Mouse Joystick for IL-2 Sturmovik 1946
 ============================================================
 
-**Download:** [IL2MouseStick-Setup-v0.2.zip](https://github.com/4MWIT/IL2-1946-Mouse-Stick/releases/latest)
+**Download:** [IL2MouseStick-Setup-v0.2.zip](https://github.com/4MWIT/IL2-1946-Mouse-Stick/releases/tag/v0.2)
 
 Mouse control for IL-2 Sturmovik 1946, built on IL-2 Graphics Extender (IL2GE)
 and IL-2 Selector. Works with BAT, Ultrapack, HSFX, SAS Modact, Dark Blue World
