@@ -1,7 +1,7 @@
-IL2MouseStick v0.2 — Mouse Joystick for IL-2 Sturmovik 1946
+IL2MouseStick v0.2.1 — Mouse Joystick for IL-2 Sturmovik 1946
 ============================================================
 
-**Download:** [IL2MouseStick-Setup-v0.2.zip](https://github.com/4MWIT/IL2-1946-Mouse-Stick/releases/tag/v0.2)
+**Download:** [IL2MouseStick-Setup-v0.2.1.zip](https://github.com/4MWIT/IL2-1946-Mouse-Stick/releases/tag/v0.2.1)
 
 Mouse control for IL-2 Sturmovik 1946, built on IL-2 Graphics Extender (IL2GE)
 and IL-2 Selector. Works with BAT, Ultrapack, HSFX, SAS Modact, Dark Blue World
@@ -13,8 +13,9 @@ and other modded 4.12.2+ installs. No vJoy and no external drivers.
 
 In the game, open **Controls** and turn on **Mouse stick** in the bottom bar.
 Moving the mouse deflects roll and pitch, and the stick stays where you leave it.
-Hold **RMB** or **MMB** to look around without moving the stick. Sensitivity,
-curve and Invert Y sit on the same bar and are saved to `conf.ini`.
+Hold **RMB** or **MMB** to look around without moving the stick. Releasing
+**MMB** returns the view to forward. Sensitivity, curve and Invert Y sit on
+the same bar and are saved to `conf.ini`.
 
 For the cleanest result, set `mouseUse=2` under `[rts]` in `conf.ini`. The
 Windows pointer then stays hidden in flight and only the HUD ring and dot are
